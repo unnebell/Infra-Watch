@@ -1,0 +1,42 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration
+agent/config.json
+agent/config.*.json
+!agent/config.example.json
+config.local.json
+config.production.json
+settings.local.json
+
+# Runtime data and logs
+data/
+logs/
+*.log
+
+# Backups and temporary files
+backups/
+*.bak
+*.backup
+*.tmp
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Credentials and keys
+credentials.json
+secrets/
+*.pem
+*.key
+
+# Operating system & tooling
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vercel
+node_modules/
+plano-server-monitor.md
