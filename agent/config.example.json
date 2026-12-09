@@ -1,0 +1,36 @@
+{
+    "serverId": "",
+    "serverLabel": "",
+    "endpointUrl": "http://127.0.0.1:8080/api/metrics",
+    "apiKey": "CHANGE_ME_ON_INSTALL",
+    "intervalSeconds": 5,
+    "gatewayToPing": "",
+    "watchedServices": [
+        {
+            "name": "LanmanServer",
+            "label": "Compartilhamento (SMB)"
+        },
+        {
+            "name": "TermService",
+            "label": "Área de Trabalho Remota"
+        },
+        {
+            "name": "Spooler",
+            "label": "Spooler de Impressão"
+        }
+    ],
+    "backup": {
+        "label": "Rotina de Backup",
+        "apiToken": "CHANGE_ME_ON_INSTALL",
+        "warnAfterHours": 24,
+        "criticalAfterHours": 48,
+        "logPaths": [],
+        "destinationPaths": [],
+        "taskNameContains": [
+            "FreeFileSync",
+            "FileSync",
+            "RealTimeSync",
+            "Backup"
+        ]
+    }
+}
